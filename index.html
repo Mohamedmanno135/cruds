@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="cruds.css">
+</head>
+<body>
+    <!--* start -->
+    <div class="cruds">
+
+    <!--! header-start -->
+    <div class="header">
+    <h2>cruds</h2>
+    <p>products management system</p>
+    </div>
+    <!--! header-end -->
+
+    <!--! start-input  -->
+<div class="input">
+    <input class="first" type="text" placeholder="title" required>
+    <br>
+    <input onkeyup="gettotal()"  type="number" class="price" placeholder="price" required>
+    <input onkeyup="gettotal()" type="number" class="taxes" placeholder="taxes">
+    <input onkeyup="gettotal()" type="number" class="ads" placeholder="ads">
+    <input onkeyup="gettotal()" type="number" class="discount" placeholder="discount">
+
+<button class="total">total:</button>
+    <br>
+    <input class="second-text" type="text" placeholder="count">
+    <input class="third-text" type="text" placeholder="category">
+</div>
+    <!--! end-input  -->
+
+    <!--! start-output -->
+<div class="output">
+    <button class="create">create</button>
+    <br>
+    <input onkeyup="searchdata(this.value)" class="first-output" type="text" placeholder="search">
+
+<div class="output-button">
+    <button onclick="getsearchmood(this.id)" id="searchtitle">search by title</button>
+    <button onclick="getsearchmood(this.id)"  id="categorytitle">search by category</button>
+</div>
+
+</div>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>TITLE</th>
+        <th>PRICE</th>
+        <th>TAXES</th>
+        <th>ADS</th>
+        <th>DISCOUNT</th>
+        <th>TOTAL</th>
+        <th>CATEGORY</th>
+        <th>UPDATE</th>
+        <th>DELETE</th>
+    </tr>
+</table>
+<div class="deleteall">
+    
+</div>
+<table class="all">
+
+</table>
+</div>
+</body>
+<script src="cruds.js"></script>
+</html>
